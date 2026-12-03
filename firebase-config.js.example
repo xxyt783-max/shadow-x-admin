@@ -1,0 +1,7 @@
+// Copy to firebase-config.js and paste your Firebase Web App config here.
+export const firebaseConfig = {
+  apiKey: "PASTE_WEB_API_KEY",
+  authDomain: "YOUR_PROJECT.firebaseapp.com",
+  projectId: "YOUR_PROJECT_ID",
+  appId: "YOUR_WEB_APP_ID"
+};
